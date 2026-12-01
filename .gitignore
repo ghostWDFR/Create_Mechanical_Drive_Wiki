@@ -1,0 +1,13 @@
+# MkDocs build output
+site/
+
+# Local tooling: asset generation, screenshot scenes, notes.
+# The generated images, icons and recipe cards in docs/ are committed.
+tools/
+DEVELOPING.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

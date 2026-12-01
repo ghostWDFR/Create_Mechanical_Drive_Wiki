@@ -1,0 +1,167 @@
+site_name: Create Mechanical Drive
+site_description: >-
+  Documentation for Create: Mechanical Drive, a NeoForge 1.21.1 addon for Create
+  that adds engines, gearboxes, transmissions, wheels, tracks and suspension
+  for building mechanical vehicles.
+site_author: _ghost_mjjn_
+# Published address (GitHub Pages).
+site_url: https://ghostwdfr.github.io/Create_Mechanical_Drive_Wiki/
+
+repo_name: ghostWDFR/Create_Mechanical_Drive
+repo_url: https://github.com/ghostWDFR/Create_Mechanical_Drive
+edit_uri: ""
+
+copyright: >-
+  Create: Mechanical Drive is an independent addon and is not an official part
+  of Create, Sable or Create: Aeronautics.
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  icon:
+    repo: fontawesome/brands/github
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.tooltips
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/sAHHxMYGnn
+      name: Discord
+    - icon: fontawesome/brands/github
+      link: https://github.com/ghostWDFR/Create_Mechanical_Drive
+      name: GitHub
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.snippets:
+      base_path: [docs/snippets]
+      check_paths: true
+      auto_append:
+        - abbreviations.md
+
+plugins:
+  - search
+
+not_in_nav: |
+  /snippets/**
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - getting-started/index.md
+      - Installation: getting-started/installation.md
+      - Core Concepts: getting-started/concepts.md
+      - "Guide: Your First Car": getting-started/first-car.md
+      - "Guide: Your First Tank": getting-started/first-tank.md
+  - Power:
+      - power/index.md
+      - Engine: power/engine.md
+      - Stirling Engine: power/stirling-engine.md
+      - Flywheel: power/flywheel.md
+      - Hand Crank: power/hand-crank.md
+      - Mechanical Starter: power/mechanical-starter.md
+      - Steering Wheel: power/steering-wheel.md
+  - Transmissions:
+      - transmissions/index.md
+      - Car Gearbox: transmissions/car-gearbox.md
+      - Tank Transmission: transmissions/tank-transmission.md
+      - Gear Reducer: transmissions/gear-reducer.md
+      - Dog Clutch: transmissions/dog-clutch.md
+      - Overrunning Clutch: transmissions/overrunning-clutch.md
+      - Worm Gears: transmissions/worm-gears.md
+      - Angle Gear: transmissions/angle-gear.md
+      - Shaft Distributors: transmissions/shaft-distributors.md
+      - Rotary Limiter: transmissions/rotary-limiter.md
+  - Connections:
+      - connections/index.md
+      - Drive Chain: connections/drive-chain.md
+      - Cardan Shaft: connections/cardan-shaft.md
+      - Rigid Links: connections/rigid-links.md
+      - Suspension Strut: connections/suspension-strut.md
+  - Wheels:
+      - wheels/index.md
+      - Wheel Mounts: wheels/wheel-mounts.md
+      - Tires: wheels/tires.md
+  - Tracks:
+      - tracks/index.md
+      - Mounts and Wheels: tracks/running-gear.md
+      - Assembling a Track: tracks/assembly.md
+      - Tuning Tracked Suspension: tracks/tuning.md
+  - Utilities:
+      - utilities/index.md
+      - Mechanical Jack: utilities/mechanical-jack.md
+      - Service Tank: utilities/service-tank.md
+      - Seats: utilities/seats.md
+      - Shaft Rotation Indicator: utilities/shaft-rotation-indicator.md
+  - Tools:
+      - tools/index.md
+      - Screwdriver: tools/screwdriver.md
+      - Adjustment Wrench: tools/adjustment-wrench.md
+      - Spring Tuning Wrench: tools/spring-tuning-wrench.md
+  - Reference:
+      - reference/index.md
+      - All Recipes: reference/recipes.md
+      - Crafting Components: reference/components.md
+      - Numbers at a Glance: reference/numbers.md
+      - Compatibility: reference/compatibility.md
+      - FAQ & Troubleshooting: reference/faq.md
+      - Gallery: reference/gallery.md
